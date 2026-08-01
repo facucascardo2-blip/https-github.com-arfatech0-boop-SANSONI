@@ -1,0 +1,6 @@
+{
+  "name": "Sistema ERP Contable, Ventas, Compras, ARCA & Tesorería",
+  "description": "Sistema integral de gestión de Ventas, Compras, IVA Ventas/Compras, Control ARCA/AFIP, Cuentas Corrientes, Tesorería y Conciliación Bancaria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
